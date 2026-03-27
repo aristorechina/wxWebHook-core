@@ -1,8 +1,15 @@
 # wxWebHook-core
 
+![wxwebhook-core](https://socialify.git.ci/aristorechina/wxwebhook-core/image?custom_language=Go&font=Rokkitt&language=1&name=1&owner=1&pattern=Circuit+Board&theme=Dark)
+
+本仓库是 [![GitHub](https://img.shields.io/badge/Github-wxWebHook-181716?style=plastic&logo=github&logoColor=white)](https://github.com/aristorechina/wxWebHook) 的一部分。
+
 `wxWebHook-core` 是一个基于 Go 的微信 Webhook 后端，项目默认监听 `http://localhost:18731`。
 
 前端见 [![GitHub](https://img.shields.io/badge/Github-wxWebHook--panel-181716?style=plastic&logo=github&logoColor=white)](https://github.com/aristorechina/wxWebHook-panel)
+
+> [!WARNING]
+> 出于安全考虑，请不要将服务暴露到公网！
 
 > [!IMPORTANT]
 > 本项目参考自 [@tencent-weixin/openclaw-weixin](https://www.npmjs.com/package/@tencent-weixin/openclaw-weixin)，使用的是微信官方在开源项目中使用的接口，并没有进行任何逆向工程的操作。
